@@ -26,10 +26,7 @@ Following the blocked pivot, the threat actor continued operating through the es
 - 2023\11\29 \- 11:39 UTC\-6 \- Assigned privileges enumerated (whoami /priv)
 - 2023\11\29 \- 11:40 UTC\-6 \- Local Administrators group queried (net.exe)
 - 2023\11\29 \- 12:02 UTC\-6 \- Domain account information requested (net user /domain victim.user)
-- YYYY\-MM\-DD \- HH:MM:SS UTC\-6 \- Domain request blocked with System Error 5 \- Access is denied
-- YYYY\-MM\-DD \- HH:MM:SS UTC\-6 \- SOC investigation initiated
-
-Replace the placeholder dates and times with the timestamps recorded in Elastic.
+- 2023\11\29 \- 12:03 UTC\-6 \- Domain request blocked with System Error 5 \- Access is denied
 
 ### Investigation Findings
 
