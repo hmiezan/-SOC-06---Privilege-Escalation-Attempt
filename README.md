@@ -129,11 +129,7 @@ This investigation reinforced the importance of distinguishing between:
 - Attempted privilege escalation
 - Confirmed privilege escalation
 
-### ServiceNow Ticket
-
-[View the SOC\-06 ServiceNow\-style ticket](https://cr.m365copilotapp.svc.cloud.microsoft/hwav2/chat/conversation/ServiceNow_Ticket.md)
-
 ### Incident Report
 
-[View the SOC\-06 incident report](https://cr.m365copilotapp.svc.cloud.microsoft/hwav2/chat/conversation/Incident_Report.md)
+
 
